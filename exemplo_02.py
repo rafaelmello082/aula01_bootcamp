@@ -1,0 +1,1 @@
+print(int(input('Digite o 1º número: ')) + int(input('Digite o 2º número: ')))
